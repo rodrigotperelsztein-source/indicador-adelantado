@@ -1,6 +1,6 @@
 {
- "corrida": "2026-11-28T09:29:52+00:00",
- "corrida_local": "28/11/2026 06:29",
+ "corrida": "2026-12-01T00:07:28+00:00",
+ "corrida_local": "30/11/2026 21:07",
  "ultimo_emae": "2026-09",
  "meses": [
   {
@@ -195,9 +195,9 @@
      "grupo": "Mes en curso",
      "pronostico": 0.58,
      "peso": 0.3361,
-     "indicador": 3.86,
-     "hasta_dia": 24,
-     "ultimo_dato": "2026-11-24",
+     "indicador": 3.88,
+     "hasta_dia": 25,
+     "ultimo_dato": "2026-11-25",
      "error_tipico": 2.07
     },
     {
