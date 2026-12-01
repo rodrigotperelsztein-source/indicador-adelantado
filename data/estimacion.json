@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-01T00:07:28+00:00",
- "corrida_local": "30/11/2026 21:07",
+ "corrida": "2026-12-01T18:08:58+00:00",
+ "corrida_local": "01/12/2026 15:08",
  "ultimo_emae": "2026-09",
  "meses": [
   {
@@ -1153,7 +1153,8 @@
    "error_tipico": 1.99,
    "proxima_publicacion": {
     "texto": "≈ del 20 a fin de noviembre",
-    "metodo": "estimada"
+    "metodo": "estimada",
+    "demorado": true
    }
   },
   {
@@ -1169,7 +1170,8 @@
    "error_tipico": 1.84,
    "proxima_publicacion": {
     "texto": "≈ del 20 a fin de noviembre",
-    "metodo": "estimada"
+    "metodo": "estimada",
+    "demorado": true
    }
   },
   {
@@ -1185,7 +1187,8 @@
    "error_tipico": 1.87,
    "proxima_publicacion": {
     "texto": "≈ del 20 a fin de noviembre",
-    "metodo": "estimada"
+    "metodo": "estimada",
+    "demorado": true
    }
   },
   {
@@ -1201,7 +1204,8 @@
    "error_tipico": 1.91,
    "proxima_publicacion": {
     "texto": "≈ del 20 a fin de noviembre",
-    "metodo": "estimada"
+    "metodo": "estimada",
+    "demorado": true
    }
   },
   {
@@ -1309,7 +1313,8 @@
    "error_tipico": 1.82,
    "proxima_publicacion": {
     "texto": "≈ mediados de noviembre",
-    "metodo": "estimada"
+    "metodo": "estimada",
+    "demorado": true
    }
   }
  ],
