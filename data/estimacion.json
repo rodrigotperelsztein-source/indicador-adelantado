@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-02T09:03:17+00:00",
- "corrida_local": "02/12/2026 06:03",
+ "corrida": "2026-12-02T23:25:37+00:00",
+ "corrida_local": "02/12/2026 20:25",
  "ultimo_emae": "2026-09",
  "meses": [
   {
@@ -93,9 +93,9 @@
      "id": "patentamientos",
      "nombre": "Patentamientos de autos",
      "grupo": "Comercio y consumo",
-     "pronostico": -1.67,
+     "pronostico": -1.66,
      "peso": 0.1125,
-     "indicador": -11.74,
+     "indicador": -11.68,
      "error_tipico": 1.79
     },
     {
@@ -226,9 +226,9 @@
      "grupo": "Mes en curso",
      "pronostico": 0.62,
      "peso": 0.3362,
-     "indicador": 3.91,
-     "hasta_dia": 26,
-     "ultimo_dato": "2026-11-26",
+     "indicador": 3.92,
+     "hasta_dia": 27,
+     "ultimo_dato": "2026-11-27",
      "error_tipico": 2.07
     },
     {
@@ -1148,8 +1148,8 @@
    "grupo": "Comercio y consumo",
    "fuente": "monitor-series",
    "serie": "patentamientos.autos",
-   "ultimo_mes": "2026-10",
-   "variacion_ultimo": -11.74,
+   "ultimo_mes": "2026-11",
+   "variacion_ultimo": 10.76,
    "unidad_variacion": "%",
    "correlacion": 0.64,
    "error_tipico": 1.79
