@@ -1,19 +1,19 @@
 {
- "corrida": "2026-12-01T18:08:58+00:00",
- "corrida_local": "01/12/2026 15:08",
+ "corrida": "2026-12-02T09:03:17+00:00",
+ "corrida_local": "02/12/2026 06:03",
  "ultimo_emae": "2026-09",
  "meses": [
   {
    "mes": "2026-10",
-   "estimacion": -1.28,
-   "inferior": -3.95,
-   "superior": 1.46,
-   "inferior68": -2.91,
-   "superior68": 0.38,
+   "estimacion": -1.24,
+   "inferior": -3.93,
+   "superior": 1.52,
+   "inferior68": -2.89,
+   "superior68": 0.43,
    "dias_habiles_vs_anio_anterior": -1,
-   "error_tipico": 1.67,
+   "error_tipico": 1.68,
    "error_ingenuo": 1.89,
-   "indicadores_disponibles": 13,
+   "indicadores_disponibles": 17,
    "indicadores_totales": 25,
    "disponibles": [
     "acero",
@@ -21,8 +21,12 @@
     "cemento",
     "construya",
     "electricidad_industria",
+    "faena",
+    "impo_capital",
+    "impo_intermedios",
     "importaciones",
     "indice_lider",
+    "ipip",
     "iva",
     "leche",
     "metalurgia",
@@ -35,8 +39,8 @@
      "id": "factor",
      "nombre": "Factor común (promedio de todos los indicadores)",
      "grupo": "Todos",
-     "pronostico": -0.63,
-     "peso": 0.1653,
+     "pronostico": -0.8,
+     "peso": 0.1635,
      "indicador": null,
      "error_tipico": 1.49
     },
@@ -45,7 +49,7 @@
      "nombre": "Importaciones (INDEC)",
      "grupo": "Comercio exterior",
      "pronostico": -1.14,
-     "peso": 0.1373,
+     "peso": 0.1358,
      "indicador": -6.74,
      "error_tipico": 1.63
     },
@@ -54,16 +58,25 @@
      "nombre": "Despacho de cemento (AFCP)",
      "grupo": "Construcción",
      "pronostico": -1.64,
-     "peso": 0.1256,
+     "peso": 0.1242,
      "indicador": -9.34,
      "error_tipico": 1.71
+    },
+    {
+     "id": "impo_capital",
+     "nombre": "Importaciones de bienes de capital",
+     "grupo": "Comercio exterior",
+     "pronostico": -0.95,
+     "peso": 0.1185,
+     "indicador": 2.85,
+     "error_tipico": 1.75
     },
     {
      "id": "seguridad_social",
      "nombre": "Recaudación de seguridad social real (ARCA)",
      "grupo": "Empleo, crédito y expectativas",
      "pronostico": -1.05,
-     "peso": 0.1195,
+     "peso": 0.1182,
      "indicador": 0.53,
      "error_tipico": 1.75
     },
@@ -72,7 +85,7 @@
      "nombre": "Índice Líder (UTDT)",
      "grupo": "Empleo, crédito y expectativas",
      "pronostico": -1.4,
-     "peso": 0.117,
+     "peso": 0.1156,
      "indicador": -4.56,
      "error_tipico": 1.77
     },
@@ -81,7 +94,7 @@
      "nombre": "Patentamientos de autos",
      "grupo": "Comercio y consumo",
      "pronostico": -1.67,
-     "peso": 0.1138,
+     "peso": 0.1125,
      "indicador": -11.74,
      "error_tipico": 1.79
     },
@@ -90,18 +103,9 @@
      "nombre": "Producción automotriz (ADEFA)",
      "grupo": "Industria",
      "pronostico": -1.5,
-     "peso": 0.113,
+     "peso": 0.1117,
      "indicador": -14.36,
      "error_tipico": 1.8
-    },
-    {
-     "id": "prestamos",
-     "nombre": "Préstamos comerciales reales (BCRA)",
-     "grupo": "Empleo, crédito y expectativas",
-     "pronostico": -1.52,
-     "peso": 0.1086,
-     "indicador": 2.73,
-     "error_tipico": 1.84
     },
     {
      "id": "metalurgia",
@@ -149,6 +153,24 @@
      "error_tipico": 1.88
     },
     {
+     "id": "impo_intermedios",
+     "nombre": "Importaciones de bienes intermedios",
+     "grupo": "Comercio exterior",
+     "pronostico": -1.4,
+     "peso": 0.0,
+     "indicador": 1.88,
+     "error_tipico": 1.93
+    },
+    {
+     "id": "prestamos",
+     "nombre": "Préstamos comerciales reales (BCRA)",
+     "grupo": "Empleo, crédito y expectativas",
+     "pronostico": -1.52,
+     "peso": 0.0,
+     "indicador": 2.73,
+     "error_tipico": 1.84
+    },
+    {
      "id": "leche",
      "nombre": "Producción de leche",
      "grupo": "Agro",
@@ -156,6 +178,15 @@
      "peso": 0.0,
      "indicador": 1.03,
      "error_tipico": 1.86
+    },
+    {
+     "id": "faena",
+     "nombre": "Faena vacuna",
+     "grupo": "Agro",
+     "pronostico": -2.38,
+     "peso": 0.0,
+     "indicador": -11.57,
+     "error_tipico": 1.82
     }
    ],
    "preliminar": false
@@ -163,13 +194,13 @@
   {
    "mes": "2026-11",
    "preliminar": true,
-   "estimacion": 0.57,
-   "inferior": -3.54,
-   "superior": 4.85,
-   "inferior68": -1.95,
-   "superior68": 3.15,
+   "estimacion": 0.6,
+   "inferior": -3.51,
+   "superior": 4.9,
+   "inferior68": -1.92,
+   "superior68": 3.19,
    "dias_habiles_vs_anio_anterior": 1,
-   "error_tipico": 2.53,
+   "error_tipico": 2.54,
    "error_ingenuo": null,
    "indicadores_disponibles": 2,
    "indicadores_totales": 2,
@@ -182,7 +213,7 @@
      "id": "ingenuo",
      "nombre": "Variación del mes anterior, corregida por días hábiles y cosecha",
      "grupo": "Mes en curso",
-     "pronostico": 0.47,
+     "pronostico": 0.5,
      "peso": 0.3746,
      "indicador": null,
      "hasta_dia": null,
@@ -193,19 +224,19 @@
      "id": "prestamos_diario",
      "nombre": "Préstamos comerciales reales (mes hasta la fecha)",
      "grupo": "Mes en curso",
-     "pronostico": 0.58,
-     "peso": 0.3361,
-     "indicador": 3.88,
-     "hasta_dia": 25,
-     "ultimo_dato": "2026-11-25",
+     "pronostico": 0.62,
+     "peso": 0.3362,
+     "indicador": 3.91,
+     "hasta_dia": 26,
+     "ultimo_dato": "2026-11-26",
      "error_tipico": 2.07
     },
     {
      "id": "electricidad_industria_diaria",
      "nombre": "Electricidad de grandes usuarios industriales (mes hasta la fecha)",
      "grupo": "Mes en curso",
-     "pronostico": 0.69,
-     "peso": 0.2893,
+     "pronostico": 0.72,
+     "peso": 0.2892,
      "indicador": 1.64,
      "hasta_dia": 25,
      "ultimo_dato": "2026-11-25",
@@ -1036,16 +1067,11 @@
    "grupo": "Industria",
    "fuente": "monitor-series",
    "serie": "came.ipip_var_ia",
-   "ultimo_mes": "2026-09",
-   "variacion_ultimo": -2.4,
+   "ultimo_mes": "2026-10",
+   "variacion_ultimo": -4.7,
    "unidad_variacion": "%",
    "correlacion": 0.6,
-   "error_tipico": null,
-   "proxima_publicacion": {
-    "texto": "≈ primera quincena de noviembre",
-    "metodo": "estimada",
-    "demorado": true
-   }
+   "error_tipico": null
   },
   {
    "id": "electricidad_industria",
@@ -1226,15 +1252,11 @@
    "grupo": "Comercio exterior",
    "fuente": "monitor-series",
    "serie": "comercio_exterior.impo_capital",
-   "ultimo_mes": "2026-09",
-   "variacion_ultimo": -10.39,
+   "ultimo_mes": "2026-10",
+   "variacion_ultimo": 2.85,
    "unidad_variacion": "%",
    "correlacion": 0.74,
-   "error_tipico": 1.75,
-   "proxima_publicacion": {
-    "fecha": "2026-12-18",
-    "metodo": "oficial"
-   }
+   "error_tipico": 1.75
   },
   {
    "id": "impo_intermedios",
@@ -1242,15 +1264,11 @@
    "grupo": "Comercio exterior",
    "fuente": "monitor-series",
    "serie": "comercio_exterior.impo_intermedios",
-   "ultimo_mes": "2026-09",
-   "variacion_ultimo": 11.88,
+   "ultimo_mes": "2026-10",
+   "variacion_ultimo": 1.88,
    "unidad_variacion": "%",
    "correlacion": 0.49,
-   "error_tipico": 1.93,
-   "proxima_publicacion": {
-    "fecha": "2026-12-18",
-    "metodo": "oficial"
-   }
+   "error_tipico": 1.93
   },
   {
    "id": "seguridad_social",
@@ -1306,16 +1324,11 @@
    "grupo": "Agro",
    "fuente": "monitor-series",
    "serie": "faena.vacunos",
-   "ultimo_mes": "2026-09",
-   "variacion_ultimo": -11.0,
+   "ultimo_mes": "2026-10",
+   "variacion_ultimo": -11.57,
    "unidad_variacion": "%",
    "correlacion": 0.15,
-   "error_tipico": 1.82,
-   "proxima_publicacion": {
-    "texto": "≈ mediados de noviembre",
-    "metodo": "estimada",
-    "demorado": true
-   }
+   "error_tipico": 1.82
   }
  ],
  "avisos": [],
@@ -1330,14 +1343,14 @@
     "hasta": "2026-10",
     "valor": 0.75,
     "inferior": 0.48,
-    "superior": 1.02,
+    "superior": 1.03,
     "preliminar": false
    },
    {
     "hasta": "2026-11",
-    "valor": 0.73,
+    "valor": 0.74,
     "inferior": 0.13,
-    "superior": 1.36,
+    "superior": 1.37,
     "preliminar": true
    }
   ]
@@ -1435,15 +1448,15 @@
   },
   {
    "trimestre": "2026-T4",
-   "nivel": 152.54,
+   "nivel": 152.59,
    "meses": 2,
    "oficiales": 0,
    "estimados": 1,
    "preliminares": 1,
-   "variacion": 1.1,
-   "error_tipico": 1.4,
-   "inferior": -1.2,
-   "superior": 3.4,
+   "variacion": 1.13,
+   "error_tipico": 1.41,
+   "inferior": -1.18,
+   "superior": 3.44,
    "rem": 1.97,
    "rem_encuesta": "2026-10"
   }
