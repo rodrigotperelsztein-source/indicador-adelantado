@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-04T19:43:54+00:00",
- "corrida_local": "04/12/2026 16:43",
+ "corrida": "2026-12-05T09:52:46+00:00",
+ "corrida_local": "05/12/2026 06:52",
  "ultimo_emae": "2026-09",
  "meses": [
   {
@@ -233,56 +233,60 @@
   },
   {
    "mes": "2026-11",
-   "preliminar": true,
-   "estimacion": 0.57,
-   "inferior": -3.58,
-   "superior": 4.9,
-   "inferior68": -1.97,
-   "superior68": 3.18,
+   "estimacion": 0.47,
+   "inferior": -2.16,
+   "superior": 3.18,
+   "inferior68": -1.13,
+   "superior68": 2.11,
    "dias_habiles_vs_anio_anterior": 1,
-   "error_tipico": 2.56,
-   "error_ingenuo": null,
-   "indicadores_disponibles": 2,
-   "indicadores_totales": 2,
+   "error_tipico": 1.61,
+   "error_ingenuo": 1.89,
+   "indicadores_disponibles": 3,
+   "indicadores_totales": 25,
    "disponibles": [
-    "prestamos_diario",
-    "electricidad_industria_diaria"
+    "autos",
+    "electricidad_industria",
+    "patentamientos"
    ],
    "modelos": [
     {
-     "id": "ingenuo",
-     "nombre": "Variación del mes anterior, corregida por días hábiles y cosecha",
-     "grupo": "Mes en curso",
-     "pronostico": 0.47,
-     "peso": 0.3745,
+     "id": "factor",
+     "nombre": "Factor común (promedio de todos los indicadores)",
+     "grupo": "Todos",
+     "pronostico": 0.79,
+     "peso": 0.352,
      "indicador": null,
-     "hasta_dia": null,
-     "ultimo_dato": null,
-     "error_tipico": 1.96
+     "error_tipico": 1.49
     },
     {
-     "id": "prestamos_diario",
-     "nombre": "Préstamos comerciales reales (mes hasta la fecha)",
-     "grupo": "Mes en curso",
-     "pronostico": 0.59,
-     "peso": 0.3364,
-     "indicador": 3.95,
-     "hasta_dia": 30,
-     "ultimo_dato": "2026-11-30",
-     "error_tipico": 2.07
+     "id": "patentamientos",
+     "nombre": "Patentamientos de autos",
+     "grupo": "Comercio y consumo",
+     "pronostico": 0.6,
+     "peso": 0.2423,
+     "indicador": 10.76,
+     "error_tipico": 1.79
     },
     {
-     "id": "electricidad_industria_diaria",
-     "nombre": "Electricidad de grandes usuarios industriales (mes hasta la fecha)",
-     "grupo": "Mes en curso",
-     "pronostico": 0.69,
-     "peso": 0.2891,
-     "indicador": 1.64,
-     "hasta_dia": 25,
-     "ultimo_dato": "2026-11-25",
-     "error_tipico": 2.23
+     "id": "autos",
+     "nombre": "Producción automotriz (ADEFA)",
+     "grupo": "Industria",
+     "pronostico": -0.31,
+     "peso": 0.2405,
+     "indicador": -17.78,
+     "error_tipico": 1.8
+    },
+    {
+     "id": "electricidad_industria",
+     "nombre": "Demanda eléctrica de grandes usuarios industriales (CAMMESA)",
+     "grupo": "Industria",
+     "pronostico": 0.77,
+     "peso": 0.1653,
+     "indicador": 1.88,
+     "error_tipico": 2.17
     }
-   ]
+   ],
+   "preliminar": false
   }
  ],
  "emae": [
@@ -1067,8 +1071,8 @@
    "grupo": "Industria",
    "fuente": "monitor-series",
    "serie": "adefa.produccion",
-   "ultimo_mes": "2026-10",
-   "variacion_ultimo": -14.36,
+   "ultimo_mes": "2026-11",
+   "variacion_ultimo": -17.78,
    "unidad_variacion": "%",
    "correlacion": 0.26,
    "error_tipico": 1.8
@@ -1119,8 +1123,8 @@
    "grupo": "Industria",
    "fuente": "monitor-series",
    "serie": "cammesa_gu_actividad_mensual.industrias",
-   "ultimo_mes": "2026-10",
-   "variacion_ultimo": -0.67,
+   "ultimo_mes": "2026-11",
+   "variacion_ultimo": 1.88,
    "unidad_variacion": "%",
    "correlacion": 0.45,
    "error_tipico": 2.17
@@ -1368,10 +1372,10 @@
    },
    {
     "hasta": "2026-11",
-    "valor": 0.73,
-    "inferior": 0.12,
-    "superior": 1.37,
-    "preliminar": true
+    "valor": 0.72,
+    "inferior": 0.24,
+    "superior": 1.22,
+    "preliminar": false
    }
   ]
  },
@@ -1468,15 +1472,15 @@
   },
   {
    "trimestre": "2026-T4",
-   "nivel": 152.54,
+   "nivel": 152.46,
    "meses": 2,
    "oficiales": 0,
-   "estimados": 1,
-   "preliminares": 1,
-   "variacion": 1.1,
-   "error_tipico": 1.43,
-   "inferior": -1.25,
-   "superior": 3.45,
+   "estimados": 2,
+   "preliminares": 0,
+   "variacion": 1.05,
+   "error_tipico": 1.11,
+   "inferior": -0.78,
+   "superior": 2.88,
    "rem": 1.97,
    "rem_encuesta": "2026-10"
   }
