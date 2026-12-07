@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-05T09:52:46+00:00",
- "corrida_local": "05/12/2026 06:52",
+ "corrida": "2026-12-07T10:34:53+00:00",
+ "corrida_local": "07/12/2026 07:34",
  "ultimo_emae": "2026-09",
  "meses": [
   {
@@ -1355,7 +1355,9 @@
    "error_tipico": 1.82
   }
  ],
- "avisos": [],
+ "avisos": [
+  "cosecha: se usa la copia anterior (No pude bajar https://apis.datos.gob.ar/series/api/series/?ids=34.2_STSOJ_0_P_16,34.2_MTMAI_0_P_16,34.2_TTTRI_0_P_17,34.2_GTGIR_0_P_19&start_date=2000-01-01&format=csv: 521 Server Error: <none> for url: https://apis.datos.gob.ar/series/api/series/?ids=34.2_STSOJ_0_P_16,34.2_MTMAI_0_P_16,34.2_TTTRI_0_P_17,34.2_GTGIR_0_P_19&start_date=2000-01-01&format=csv)"
+ ],
  "acumulado": {
   "anio": 2026,
   "real": {
