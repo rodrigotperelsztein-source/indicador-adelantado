@@ -7,10 +7,17 @@ name: Estimar EMAE
 
 on:
   schedule:
-    # Todos los días (horas en UTC; Buenos Aires = UTC-3), después de las corridas del monitor:
-    # 08:17 y 22:53. Varios indicadores salen a cualquier hora del mes.
-    - cron: "17 11 * * *"
-    - cron: "53 1 * * *"
+    # Todos los días (horas en UTC; Buenos Aires = UTC-3), después de las corridas del monitor.
+    # Varios indicadores salen a cualquier hora del mes, pero los del INDEC salen a las 16:00 de
+    # Buenos Aires y el monitor los toma esa misma noche: el 9 de diciembre de 2026 los subió a las
+    # 23:52 y esta corrida, que había sido a las 22:31, se perdió el IPI por hora y media.
+    # Son cuatro horarios y no dos porque el cron de GitHub es un pedido, no una garantía: ese mismo
+    # día el de las 08:17 no se disparó. Dos quedan después de la ventana nocturna del monitor y dos
+    # a la mañana, así que si falla uno lo levanta el siguiente.
+    - cron: "53 1 * * *"    # 22:53 de Buenos Aires, del día anterior
+    - cron: "40 4 * * *"    # 01:40, después de que el monitor cierra la noche
+    - cron: "17 11 * * *"   # 08:17
+    - cron: "23 13 * * *"   # 10:23, fuera de la franja de 6 a 9 de la mañana del Pacífico, que viene demorada
   workflow_dispatch:
 
 permissions: {}
