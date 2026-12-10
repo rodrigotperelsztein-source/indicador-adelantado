@@ -1,19 +1,19 @@
 {
- "corrida": "2026-12-10T01:31:56+00:00",
- "corrida_local": "09/12/2026 22:31",
+ "corrida": "2026-12-10T13:44:45+00:00",
+ "corrida_local": "10/12/2026 10:44",
  "ultimo_emae": "2026-09",
  "meses": [
   {
    "mes": "2026-10",
-   "estimacion": -1.28,
-   "inferior": -4.04,
-   "superior": 1.55,
-   "inferior68": -2.97,
-   "superior68": 0.43,
+   "estimacion": -1.05,
+   "inferior": -3.68,
+   "superior": 1.65,
+   "inferior68": -2.65,
+   "superior68": 0.58,
    "dias_habiles_vs_anio_anterior": -1,
-   "error_tipico": 1.72,
+   "error_tipico": 1.64,
    "error_ingenuo": 1.89,
-   "indicadores_disponibles": 21,
+   "indicadores_disponibles": 23,
    "indicadores_totales": 25,
    "disponibles": [
     "acero",
@@ -29,7 +29,9 @@
     "impo_intermedios",
     "importaciones",
     "indice_lider",
+    "ipi",
     "ipip",
+    "isac",
     "iva",
     "leche",
     "metalurgia",
@@ -40,11 +42,20 @@
    ],
    "modelos": [
     {
+     "id": "ipi",
+     "nombre": "IPI manufacturero (INDEC)",
+     "grupo": "Industria",
+     "pronostico": -0.08,
+     "peso": 0.1692,
+     "indicador": -2.69,
+     "error_tipico": 1.42
+    },
+    {
      "id": "factor",
      "nombre": "Factor común (promedio de todos los indicadores)",
      "grupo": "Todos",
-     "pronostico": -1.04,
-     "peso": 0.1635,
+     "pronostico": -0.98,
+     "peso": 0.1529,
      "indicador": null,
      "error_tipico": 1.49
     },
@@ -53,7 +64,7 @@
      "nombre": "Importaciones (INDEC)",
      "grupo": "Comercio exterior",
      "pronostico": -1.14,
-     "peso": 0.1358,
+     "peso": 0.127,
      "indicador": -6.74,
      "error_tipico": 1.63
     },
@@ -62,7 +73,7 @@
      "nombre": "Despacho de cemento (AFCP)",
      "grupo": "Construcción",
      "pronostico": -1.64,
-     "peso": 0.1242,
+     "peso": 0.1162,
      "indicador": -9.34,
      "error_tipico": 1.71
     },
@@ -71,7 +82,7 @@
      "nombre": "Importaciones de bienes de capital",
      "grupo": "Comercio exterior",
      "pronostico": -0.95,
-     "peso": 0.1185,
+     "peso": 0.1109,
      "indicador": 2.85,
      "error_tipico": 1.75
     },
@@ -80,7 +91,7 @@
      "nombre": "Recaudación de seguridad social real (ARCA)",
      "grupo": "Empleo, crédito y expectativas",
      "pronostico": -1.05,
-     "peso": 0.1182,
+     "peso": 0.1105,
      "indicador": 0.53,
      "error_tipico": 1.75
     },
@@ -89,7 +100,7 @@
      "nombre": "Índice Líder (UTDT)",
      "grupo": "Empleo, crédito y expectativas",
      "pronostico": -1.4,
-     "peso": 0.1156,
+     "peso": 0.1082,
      "indicador": -4.56,
      "error_tipico": 1.77
     },
@@ -98,18 +109,9 @@
      "nombre": "Patentamientos de autos",
      "grupo": "Comercio y consumo",
      "pronostico": -1.66,
-     "peso": 0.1125,
+     "peso": 0.1052,
      "indicador": -11.68,
      "error_tipico": 1.79
-    },
-    {
-     "id": "autos",
-     "nombre": "Producción automotriz (ADEFA)",
-     "grupo": "Industria",
-     "pronostico": -1.5,
-     "peso": 0.1117,
-     "indicador": -14.36,
-     "error_tipico": 1.8
     },
     {
      "id": "metalurgia",
@@ -119,6 +121,15 @@
      "peso": 0.0,
      "indicador": -2.11,
      "error_tipico": 1.95
+    },
+    {
+     "id": "autos",
+     "nombre": "Producción automotriz (ADEFA)",
+     "grupo": "Industria",
+     "pronostico": -1.5,
+     "peso": 0.0,
+     "indicador": -14.36,
+     "error_tipico": 1.8
     },
     {
      "id": "acero",
@@ -137,6 +148,15 @@
      "peso": 0.0,
      "indicador": -0.67,
      "error_tipico": 2.17
+    },
+    {
+     "id": "isac",
+     "nombre": "ISAC (INDEC)",
+     "grupo": "Construcción",
+     "pronostico": -1.35,
+     "peso": 0.0,
+     "indicador": -3.15,
+     "error_tipico": 1.92
     },
     {
      "id": "construya",
@@ -233,11 +253,11 @@
   },
   {
    "mes": "2026-11",
-   "estimacion": 0.47,
-   "inferior": -2.16,
-   "superior": 3.18,
-   "inferior68": -1.13,
-   "superior68": 2.11,
+   "estimacion": 0.64,
+   "inferior": -1.99,
+   "superior": 3.35,
+   "inferior68": -0.97,
+   "superior68": 2.28,
    "dias_habiles_vs_anio_anterior": 1,
    "error_tipico": 1.61,
    "error_ingenuo": 1.89,
@@ -253,8 +273,8 @@
      "id": "factor",
      "nombre": "Factor común (promedio de todos los indicadores)",
      "grupo": "Todos",
-     "pronostico": 0.79,
-     "peso": 0.352,
+     "pronostico": 0.91,
+     "peso": 0.3519,
      "indicador": null,
      "error_tipico": 1.49
     },
@@ -262,7 +282,7 @@
      "id": "patentamientos",
      "nombre": "Patentamientos de autos",
      "grupo": "Comercio y consumo",
-     "pronostico": 0.6,
+     "pronostico": 0.81,
      "peso": 0.2423,
      "indicador": 10.76,
      "error_tipico": 1.79
@@ -271,7 +291,7 @@
      "id": "autos",
      "nombre": "Producción automotriz (ADEFA)",
      "grupo": "Industria",
-     "pronostico": -0.31,
+     "pronostico": -0.12,
      "peso": 0.2405,
      "indicador": -17.78,
      "error_tipico": 1.8
@@ -280,7 +300,7 @@
      "id": "electricidad_industria",
      "nombre": "Demanda eléctrica de grandes usuarios industriales (CAMMESA)",
      "grupo": "Industria",
-     "pronostico": 0.77,
+     "pronostico": 0.97,
      "peso": 0.1653,
      "indicador": 1.88,
      "error_tipico": 2.17
@@ -967,13 +987,13 @@
   {
    "mes": "2026-08",
    "real": -1.63,
-   "estimada": 0.51,
+   "estimada": 0.52,
    "ingenuo": -0.12
   },
   {
    "mes": "2026-09",
    "real": -1.2,
-   "estimada": -0.12,
+   "estimada": -0.11,
    "ingenuo": -1.14
   }
  ],
@@ -1043,15 +1063,11 @@
    "grupo": "Industria",
    "fuente": "monitor-series",
    "serie": "ipi.original",
-   "ultimo_mes": "2026-09",
-   "variacion_ultimo": -1.78,
+   "ultimo_mes": "2026-10",
+   "variacion_ultimo": -2.69,
    "unidad_variacion": "%",
    "correlacion": 0.69,
-   "error_tipico": 1.41,
-   "proxima_publicacion": {
-    "fecha": "2026-12-09",
-    "metodo": "oficial"
-   }
+   "error_tipico": 1.42
   },
   {
    "id": "metalurgia",
@@ -1135,15 +1151,11 @@
    "grupo": "Construcción",
    "fuente": "monitor-series",
    "serie": "isac.original",
-   "ultimo_mes": "2026-09",
-   "variacion_ultimo": 5.08,
+   "ultimo_mes": "2026-10",
+   "variacion_ultimo": -3.15,
    "unidad_variacion": "%",
    "correlacion": 0.59,
-   "error_tipico": 1.92,
-   "proxima_publicacion": {
-    "fecha": "2026-12-09",
-    "metodo": "oficial"
-   }
+   "error_tipico": 1.92
   },
   {
    "id": "cemento",
@@ -1355,7 +1367,9 @@
    "error_tipico": 1.82
   }
  ],
- "avisos": [],
+ "avisos": [
+  "cosecha: se usa la copia anterior (No pude bajar https://apis.datos.gob.ar/series/api/series/?ids=34.2_STSOJ_0_P_16,34.2_MTMAI_0_P_16,34.2_TTTRI_0_P_17,34.2_GTGIR_0_P_19&start_date=2000-01-01&format=csv: 522 Server Error: <none> for url: https://apis.datos.gob.ar/series/api/series/?ids=34.2_STSOJ_0_P_16,34.2_MTMAI_0_P_16,34.2_TTTRI_0_P_17,34.2_GTGIR_0_P_19&start_date=2000-01-01&format=csv)"
+ ],
  "acumulado": {
   "anio": 2026,
   "real": {
@@ -1365,16 +1379,16 @@
   "estimados": [
    {
     "hasta": "2026-10",
-    "valor": 0.75,
-    "inferior": 0.47,
-    "superior": 1.03,
+    "valor": 0.77,
+    "inferior": 0.51,
+    "superior": 1.04,
     "preliminar": false
    },
    {
     "hasta": "2026-11",
-    "valor": 0.72,
-    "inferior": 0.24,
-    "superior": 1.22,
+    "valor": 0.76,
+    "inferior": 0.29,
+    "superior": 1.25,
     "preliminar": false
    }
   ]
@@ -1472,15 +1486,15 @@
   },
   {
    "trimestre": "2026-T4",
-   "nivel": 152.46,
+   "nivel": 152.77,
    "meses": 2,
    "oficiales": 0,
    "estimados": 2,
    "preliminares": 0,
-   "variacion": 1.05,
-   "error_tipico": 1.11,
-   "inferior": -0.78,
-   "superior": 2.88,
+   "variacion": 1.25,
+   "error_tipico": 1.08,
+   "inferior": -0.53,
+   "superior": 3.03,
    "rem": 1.97,
    "rem_encuesta": "2026-10"
   }
