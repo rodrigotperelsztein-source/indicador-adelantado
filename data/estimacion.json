@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-11T04:26:37+00:00",
- "corrida_local": "11/12/2026 01:26",
+ "corrida": "2026-12-11T17:12:56+00:00",
+ "corrida_local": "11/12/2026 14:12",
  "ultimo_emae": "2026-09",
  "meses": [
   {
@@ -1402,17 +1402,17 @@
   ]
  },
  "rem": {
-  "encuesta": "2026-10",
+  "encuesta": "2026-11",
   "trimestres": {
-   "2026-T3": -2.3,
-   "2026-T4": 1.97,
-   "2027-T1": 0.89
+   "2026-T3": -1.8,
+   "2026-T4": 1.5,
+   "2027-T1": 0.91
   },
   "pib_anio": {
    "anio": 2026,
-   "valor": 0.7
+   "valor": 0.6
   },
-  "pib_anio_siguiente": 2.09
+  "pib_anio_siguiente": 1.7
  },
  "trimestres": [
   {
@@ -1489,8 +1489,8 @@
    "estimados": 0,
    "preliminares": 0,
    "variacion": -1.77,
-   "rem": -2.3,
-   "rem_encuesta": "2026-10"
+   "rem": -1.8,
+   "rem_encuesta": "2026-11"
   },
   {
    "trimestre": "2026-T4",
@@ -1503,8 +1503,8 @@
    "error_tipico": 1.1,
    "inferior": -0.37,
    "superior": 3.25,
-   "rem": 1.97,
-   "rem_encuesta": "2026-10"
+   "rem": 1.5,
+   "rem_encuesta": "2026-11"
   }
  ],
  "recesion_tecnica": true,
