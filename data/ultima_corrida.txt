@@ -1,6 +1,5 @@
-Trimestres (desest., var. %): 2026-T1 +0.76, 2026-T2 -1.02, 2026-T3 -1.77, 2026-T4 +1.25 (2 meses)
-Acumulado 2026 hasta 2026-09: +0.98%; con 2026-10: +0.77%; con 2026-11: +0.76%
+Trimestres (desest., var. %): 2026-T1 +0.76, 2026-T2 -1.02, 2026-T3 -1.77, 2026-T4 +1.44 (2 meses)
+Acumulado 2026 hasta 2026-09: +0.98%; con 2026-10: +0.77%; con 2026-11: +0.79%
 2026-10: -1.1% i.a. (entre -3.7% y +1.6%), 23/25 indicadores, error típico 1.64 pp
-2026-11: +0.6% i.a. (entre -2.0% y +3.4%), 3/25 indicadores, error típico 1.61 pp
+2026-11: +1.0% i.a. (entre -1.7% y +3.8%), 4/25 indicadores, error típico 1.67 pp
 Evaluación 36 meses: combinada 1.54 pp, ingenuo 1.91 pp; el dato cayó dentro de la banda de 68% el 66.7% de las veces y de la de 90% el 91.7% (36 meses)
-AVISO: cosecha: se usa la copia anterior (No pude bajar https://apis.datos.gob.ar/series/api/series/?ids=34.2_STSOJ_0_P_16,34.2_MTMAI_0_P_16,34.2_TTTRI_0_P_17,34.2_GTGIR_0_P_19&start_date=2000-01-01&format=csv: 522 Server Error: <none> for url: https://apis.datos.gob.ar/series/api/series/?ids=34.2_STSOJ_0_P_16,34.2_MTMAI_0_P_16,34.2_TTTRI_0_P_17,34.2_GTGIR_0_P_19&start_date=2000-01-01&format=csv)

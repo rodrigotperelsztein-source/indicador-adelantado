@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-10T13:44:45+00:00",
- "corrida_local": "10/12/2026 10:44",
+ "corrida": "2026-12-11T04:26:37+00:00",
+ "corrida_local": "11/12/2026 01:26",
  "ultimo_emae": "2026-09",
  "meses": [
   {
@@ -253,18 +253,19 @@
   },
   {
    "mes": "2026-11",
-   "estimacion": 0.64,
-   "inferior": -1.99,
-   "superior": 3.35,
-   "inferior68": -0.97,
-   "superior68": 2.28,
+   "estimacion": 1.01,
+   "inferior": -1.73,
+   "superior": 3.83,
+   "inferior68": -0.66,
+   "superior68": 2.71,
    "dias_habiles_vs_anio_anterior": 1,
-   "error_tipico": 1.61,
+   "error_tipico": 1.67,
    "error_ingenuo": 1.89,
-   "indicadores_disponibles": 3,
+   "indicadores_disponibles": 4,
    "indicadores_totales": 25,
    "disponibles": [
     "autos",
+    "construya",
     "electricidad_industria",
     "patentamientos"
    ],
@@ -273,8 +274,8 @@
      "id": "factor",
      "nombre": "Factor común (promedio de todos los indicadores)",
      "grupo": "Todos",
-     "pronostico": 0.91,
-     "peso": 0.3519,
+     "pronostico": 1.79,
+     "peso": 0.2909,
      "indicador": null,
      "error_tipico": 1.49
     },
@@ -283,7 +284,7 @@
      "nombre": "Patentamientos de autos",
      "grupo": "Comercio y consumo",
      "pronostico": 0.81,
-     "peso": 0.2423,
+     "peso": 0.2003,
      "indicador": 10.76,
      "error_tipico": 1.79
     },
@@ -292,16 +293,25 @@
      "nombre": "Producción automotriz (ADEFA)",
      "grupo": "Industria",
      "pronostico": -0.12,
-     "peso": 0.2405,
+     "peso": 0.1988,
      "indicador": -17.78,
      "error_tipico": 1.8
+    },
+    {
+     "id": "construya",
+     "nombre": "Índice Construya",
+     "grupo": "Construcción",
+     "pronostico": 1.3,
+     "peso": 0.1734,
+     "indicador": 16.0,
+     "error_tipico": 1.93
     },
     {
      "id": "electricidad_industria",
      "nombre": "Demanda eléctrica de grandes usuarios industriales (CAMMESA)",
      "grupo": "Industria",
      "pronostico": 0.97,
-     "peso": 0.1653,
+     "peso": 0.1366,
      "indicador": 1.88,
      "error_tipico": 2.17
     }
@@ -1175,8 +1185,8 @@
    "grupo": "Construcción",
    "fuente": "monitor-series",
    "serie": "construya.indice_desest",
-   "ultimo_mes": "2026-10",
-   "variacion_ultimo": -4.26,
+   "ultimo_mes": "2026-11",
+   "variacion_ultimo": 16.0,
    "unidad_variacion": "%",
    "correlacion": 0.56,
    "error_tipico": 1.93
@@ -1367,9 +1377,7 @@
    "error_tipico": 1.82
   }
  ],
- "avisos": [
-  "cosecha: se usa la copia anterior (No pude bajar https://apis.datos.gob.ar/series/api/series/?ids=34.2_STSOJ_0_P_16,34.2_MTMAI_0_P_16,34.2_TTTRI_0_P_17,34.2_GTGIR_0_P_19&start_date=2000-01-01&format=csv: 522 Server Error: <none> for url: https://apis.datos.gob.ar/series/api/series/?ids=34.2_STSOJ_0_P_16,34.2_MTMAI_0_P_16,34.2_TTTRI_0_P_17,34.2_GTGIR_0_P_19&start_date=2000-01-01&format=csv)"
- ],
+ "avisos": [],
  "acumulado": {
   "anio": 2026,
   "real": {
@@ -1386,9 +1394,9 @@
    },
    {
     "hasta": "2026-11",
-    "valor": 0.76,
-    "inferior": 0.29,
-    "superior": 1.25,
+    "valor": 0.79,
+    "inferior": 0.31,
+    "superior": 1.29,
     "preliminar": false
    }
   ]
@@ -1486,15 +1494,15 @@
   },
   {
    "trimestre": "2026-T4",
-   "nivel": 152.77,
+   "nivel": 153.05,
    "meses": 2,
    "oficiales": 0,
    "estimados": 2,
    "preliminares": 0,
-   "variacion": 1.25,
-   "error_tipico": 1.08,
-   "inferior": -0.53,
-   "superior": 3.03,
+   "variacion": 1.44,
+   "error_tipico": 1.1,
+   "inferior": -0.37,
+   "superior": 3.25,
    "rem": 1.97,
    "rem_encuesta": "2026-10"
   }
