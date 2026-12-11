@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-11T17:12:56+00:00",
- "corrida_local": "11/12/2026 14:12",
+ "corrida": "2026-12-11T21:24:19+00:00",
+ "corrida_local": "11/12/2026 18:24",
  "ultimo_emae": "2026-09",
  "meses": [
   {
@@ -317,6 +317,47 @@
     }
    ],
    "preliminar": false
+  },
+  {
+   "mes": "2026-12",
+   "preliminar": true,
+   "estimacion": -1.39,
+   "inferior": -5.41,
+   "superior": 2.8,
+   "inferior68": -3.85,
+   "superior68": 1.14,
+   "dias_habiles_vs_anio_anterior": -1,
+   "error_tipico": 2.53,
+   "error_ingenuo": null,
+   "indicadores_disponibles": 1,
+   "indicadores_totales": 2,
+   "disponibles": [
+    "electricidad_industria_diaria"
+   ],
+   "modelos": [
+    {
+     "id": "ingenuo",
+     "nombre": "Variación del mes anterior, corregida por días hábiles y cosecha",
+     "grupo": "Mes en curso",
+     "pronostico": -1.29,
+     "peso": 0.5438,
+     "indicador": null,
+     "hasta_dia": null,
+     "ultimo_dato": null,
+     "error_tipico": 1.96
+    },
+    {
+     "id": "electricidad_industria_diaria",
+     "nombre": "Electricidad de grandes usuarios industriales (mes hasta la fecha)",
+     "grupo": "Mes en curso",
+     "pronostico": -1.51,
+     "peso": 0.4562,
+     "indicador": 0.9,
+     "hasta_dia": 10,
+     "ultimo_dato": "2026-12-10",
+     "error_tipico": 2.14
+    }
+   ]
   }
  ],
  "emae": [
@@ -1398,6 +1439,13 @@
     "inferior": 0.31,
     "superior": 1.29,
     "preliminar": false
+   },
+   {
+    "hasta": "2026-12",
+    "valor": 0.61,
+    "inferior": -0.17,
+    "superior": 1.42,
+    "preliminar": true
    }
   ]
  },
@@ -1494,19 +1542,19 @@
   },
   {
    "trimestre": "2026-T4",
-   "nivel": 153.05,
-   "meses": 2,
+   "nivel": 153.28,
+   "meses": 3,
    "oficiales": 0,
    "estimados": 2,
-   "preliminares": 0,
-   "variacion": 1.44,
-   "error_tipico": 1.1,
-   "inferior": -0.37,
-   "superior": 3.25,
+   "preliminares": 1,
+   "variacion": 1.59,
+   "error_tipico": 1.95,
+   "inferior": -1.61,
+   "superior": 4.79,
    "rem": 1.5,
    "rem_encuesta": "2026-11"
   }
  ],
- "recesion_tecnica": true,
- "recesion_tecnica_robusta": true
+ "recesion_tecnica": false,
+ "recesion_tecnica_robusta": false
 }
