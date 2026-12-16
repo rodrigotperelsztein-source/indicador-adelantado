@@ -1,23 +1,24 @@
 {
- "corrida": "2026-12-16T00:44:31+00:00",
- "corrida_local": "15/12/2026 21:44",
+ "corrida": "2026-12-16T21:50:45+00:00",
+ "corrida_local": "16/12/2026 18:50",
  "ultimo_emae": "2026-09",
  "meses": [
   {
    "mes": "2026-10",
    "estimacion": -1.05,
-   "inferior": -3.68,
-   "superior": 1.65,
-   "inferior68": -2.65,
-   "superior68": 0.58,
+   "inferior": -3.64,
+   "superior": 1.62,
+   "inferior68": -2.63,
+   "superior68": 0.57,
    "dias_habiles_vs_anio_anterior": -1,
-   "error_tipico": 1.64,
+   "error_tipico": 1.62,
    "error_ingenuo": 1.89,
-   "indicadores_disponibles": 23,
+   "indicadores_disponibles": 24,
    "indicadores_totales": 25,
    "disponibles": [
     "acero",
     "autos",
+    "capacidad",
     "cemento",
     "construya",
     "electricidad_industria",
@@ -54,7 +55,7 @@
      "id": "factor",
      "nombre": "Factor común (promedio de todos los indicadores)",
      "grupo": "Todos",
-     "pronostico": -0.98,
+     "pronostico": -0.97,
      "peso": 0.1529,
      "indicador": null,
      "error_tipico": 1.49
@@ -139,6 +140,15 @@
      "peso": 0.0,
      "indicador": -11.74,
      "error_tipico": 1.99
+    },
+    {
+     "id": "capacidad",
+     "nombre": "Uso de la capacidad instalada (INDEC)",
+     "grupo": "Industria",
+     "pronostico": -0.66,
+     "peso": 0.0,
+     "indicador": -1.6000000000000014,
+     "error_tipico": 1.84
     },
     {
      "id": "electricidad_industria",
@@ -257,7 +267,7 @@
    "inferior": -2.1,
    "superior": 3.62,
    "inferior68": -1.0,
-   "superior68": 2.47,
+   "superior68": 2.48,
    "dias_habiles_vs_anio_anterior": 1,
    "error_tipico": 1.73,
    "error_ingenuo": 1.89,
@@ -315,7 +325,7 @@
      "id": "prestamos",
      "nombre": "Préstamos comerciales reales (BCRA)",
      "grupo": "Empleo, crédito y expectativas",
-     "pronostico": 0.82,
+     "pronostico": 0.83,
      "peso": 0.117,
      "indicador": 5.02,
      "error_tipico": 1.84
@@ -333,7 +343,7 @@
      "id": "iva",
      "nombre": "Recaudación de IVA DGI real (ARCA)",
      "grupo": "Comercio y consumo",
-     "pronostico": 0.3,
+     "pronostico": 0.31,
      "peso": 0.1118,
      "indicador": -0.99,
      "error_tipico": 1.88
@@ -373,9 +383,9 @@
    "preliminar": true,
    "estimacion": -1.57,
    "inferior": -5.62,
-   "superior": 2.65,
+   "superior": 2.66,
    "inferior68": -4.05,
-   "superior68": 0.97,
+   "superior68": 0.98,
    "dias_habiles_vs_anio_anterior": -1,
    "error_tipico": 2.55,
    "error_ingenuo": null,
@@ -401,11 +411,11 @@
      "id": "prestamos_diario",
      "nombre": "Préstamos comerciales reales (mes hasta la fecha)",
      "grupo": "Mes en curso",
-     "pronostico": -1.43,
-     "peso": 0.3268,
-     "indicador": 6.36,
-     "hasta_dia": 10,
-     "ultimo_dato": "2026-12-10",
+     "pronostico": -1.42,
+     "peso": 0.3267,
+     "indicador": 6.59,
+     "hasta_dia": 11,
+     "ultimo_dato": "2026-12-11",
      "error_tipico": 2.08
     },
     {
@@ -1046,13 +1056,13 @@
   {
    "mes": "2025-11",
    "real": -0.14,
-   "estimada": 1.37,
+   "estimada": 1.38,
    "ingenuo": 1.54
   },
   {
    "mes": "2025-12",
    "real": 3.48,
-   "estimada": 2.19,
+   "estimada": 2.2,
    "ingenuo": 2.16
   },
   {
@@ -1224,15 +1234,11 @@
    "grupo": "Industria",
    "fuente": "monitor-series",
    "serie": "capacidad_instalada.nivel_general",
-   "ultimo_mes": "2026-09",
-   "variacion_ultimo": -1.3,
+   "ultimo_mes": "2026-10",
+   "variacion_ultimo": -1.6,
    "unidad_variacion": "puntos",
    "correlacion": 0.6,
-   "error_tipico": 1.84,
-   "proxima_publicacion": {
-    "fecha": "2026-12-16",
-    "metodo": "oficial"
-   }
+   "error_tipico": 1.84
   },
   {
    "id": "ipip",
@@ -1505,8 +1511,8 @@
    {
     "hasta": "2026-12",
     "valor": 0.57,
-    "inferior": -0.22,
-    "superior": 1.39,
+    "inferior": -0.21,
+    "superior": 1.38,
     "preliminar": true
    }
   ]
@@ -1611,8 +1617,8 @@
    "preliminares": 1,
    "variacion": 1.43,
    "error_tipico": 1.97,
-   "inferior": -1.82,
-   "superior": 4.68,
+   "inferior": -1.81,
+   "superior": 4.67,
    "rem": 1.5,
    "rem_encuesta": "2026-11"
   }
