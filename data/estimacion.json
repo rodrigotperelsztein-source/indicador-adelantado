@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-15T20:54:53+00:00",
- "corrida_local": "15/12/2026 17:54",
+ "corrida": "2026-12-16T00:44:31+00:00",
+ "corrida_local": "15/12/2026 21:44",
  "ultimo_emae": "2026-09",
  "meses": [
   {
@@ -253,17 +253,18 @@
   },
   {
    "mes": "2026-11",
-   "estimacion": 0.75,
-   "inferior": -2.0,
-   "superior": 3.57,
-   "inferior68": -0.93,
-   "superior68": 2.45,
+   "estimacion": 0.72,
+   "inferior": -2.1,
+   "superior": 3.62,
+   "inferior68": -1.0,
+   "superior68": 2.47,
    "dias_habiles_vs_anio_anterior": 1,
-   "error_tipico": 1.68,
+   "error_tipico": 1.73,
    "error_ingenuo": 1.89,
-   "indicadores_disponibles": 8,
+   "indicadores_disponibles": 9,
    "indicadores_totales": 25,
    "disponibles": [
+    "acero",
     "autos",
     "construya",
     "electricidad_industria",
@@ -278,7 +279,7 @@
      "id": "factor",
      "nombre": "Factor común (promedio de todos los indicadores)",
      "grupo": "Todos",
-     "pronostico": 1.17,
+     "pronostico": 1.02,
      "peso": 0.1781,
      "indicador": null,
      "error_tipico": 1.49
@@ -347,6 +348,15 @@
      "error_tipico": 1.93
     },
     {
+     "id": "acero",
+     "nombre": "Producción de acero crudo",
+     "grupo": "Industria",
+     "pronostico": 0.63,
+     "peso": 0.0,
+     "indicador": -2.59,
+     "error_tipico": 1.99
+    },
+    {
      "id": "electricidad_industria",
      "nombre": "Demanda eléctrica de grandes usuarios industriales (CAMMESA)",
      "grupo": "Industria",
@@ -361,13 +371,13 @@
   {
    "mes": "2026-12",
    "preliminar": true,
-   "estimacion": -1.55,
-   "inferior": -5.57,
-   "superior": 2.63,
-   "inferior68": -4.01,
+   "estimacion": -1.57,
+   "inferior": -5.62,
+   "superior": 2.65,
+   "inferior68": -4.05,
    "superior68": 0.97,
    "dias_habiles_vs_anio_anterior": -1,
-   "error_tipico": 2.53,
+   "error_tipico": 2.55,
    "error_ingenuo": null,
    "indicadores_disponibles": 2,
    "indicadores_totales": 2,
@@ -380,7 +390,7 @@
      "id": "ingenuo",
      "nombre": "Variación del mes anterior, corregida por días hábiles y cosecha",
      "grupo": "Mes en curso",
-     "pronostico": -1.52,
+     "pronostico": -1.54,
      "peso": 0.3661,
      "indicador": null,
      "hasta_dia": null,
@@ -391,18 +401,18 @@
      "id": "prestamos_diario",
      "nombre": "Préstamos comerciales reales (mes hasta la fecha)",
      "grupo": "Mes en curso",
-     "pronostico": -1.41,
+     "pronostico": -1.43,
      "peso": 0.3268,
-     "indicador": 5.88,
-     "hasta_dia": 9,
-     "ultimo_dato": "2026-12-09",
+     "indicador": 6.36,
+     "hasta_dia": 10,
+     "ultimo_dato": "2026-12-10",
      "error_tipico": 2.08
     },
     {
      "id": "electricidad_industria_diaria",
      "nombre": "Electricidad de grandes usuarios industriales (mes hasta la fecha)",
      "grupo": "Mes en curso",
-     "pronostico": -1.74,
+     "pronostico": -1.76,
      "peso": 0.3071,
      "indicador": 0.9,
      "hasta_dia": 10,
@@ -1202,8 +1212,8 @@
    "grupo": "Industria",
    "fuente": "monitor-series",
    "serie": "acero.acero_crudo",
-   "ultimo_mes": "2026-10",
-   "variacion_ultimo": -11.74,
+   "ultimo_mes": "2026-11",
+   "variacion_ultimo": -2.59,
    "unidad_variacion": "%",
    "correlacion": 0.39,
    "error_tipico": 1.99
@@ -1488,15 +1498,15 @@
    {
     "hasta": "2026-11",
     "valor": 0.77,
-    "inferior": 0.29,
+    "inferior": 0.28,
     "superior": 1.27,
     "preliminar": false
    },
    {
     "hasta": "2026-12",
-    "valor": 0.58,
-    "inferior": -0.2,
-    "superior": 1.38,
+    "valor": 0.57,
+    "inferior": -0.22,
+    "superior": 1.39,
     "preliminar": true
    }
   ]
@@ -1594,15 +1604,15 @@
   },
   {
    "trimestre": "2026-T4",
-   "nivel": 153.07,
+   "nivel": 153.04,
    "meses": 3,
    "oficiales": 0,
    "estimados": 2,
    "preliminares": 1,
-   "variacion": 1.45,
-   "error_tipico": 1.95,
-   "inferior": -1.76,
-   "superior": 4.66,
+   "variacion": 1.43,
+   "error_tipico": 1.97,
+   "inferior": -1.82,
+   "superior": 4.68,
    "rem": 1.5,
    "rem_encuesta": "2026-11"
   }
