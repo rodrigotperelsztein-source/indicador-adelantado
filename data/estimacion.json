@@ -1,19 +1,19 @@
 {
- "corrida": "2026-12-21T21:44:48+00:00",
- "corrida_local": "21/12/2026 18:44",
+ "corrida": "2026-12-22T08:03:02+00:00",
+ "corrida_local": "22/12/2026 05:03",
  "ultimo_emae": "2026-10",
  "meses": [
   {
    "mes": "2026-11",
    "estimacion": 0.09,
-   "inferior": -2.62,
-   "superior": 2.88,
-   "inferior68": -1.56,
-   "superior68": 1.78,
+   "inferior": -2.66,
+   "superior": 2.91,
+   "inferior68": -1.59,
+   "superior68": 1.79,
    "dias_habiles_vs_anio_anterior": 1,
-   "error_tipico": 1.67,
+   "error_tipico": 1.69,
    "error_ingenuo": 1.89,
-   "indicadores_disponibles": 10,
+   "indicadores_disponibles": 11,
    "indicadores_totales": 25,
    "disponibles": [
     "acero",
@@ -23,6 +23,7 @@
     "importaciones",
     "iva",
     "leche",
+    "metalurgia",
     "patentamientos",
     "prestamos",
     "seguridad_social"
@@ -32,7 +33,7 @@
      "id": "factor",
      "nombre": "Factor común (promedio de todos los indicadores)",
      "grupo": "Todos",
-     "pronostico": 0.57,
+     "pronostico": 0.52,
      "peso": 0.1695,
      "indicador": null,
      "error_tipico": 1.49
@@ -101,6 +102,15 @@
      "error_tipico": 1.87
     },
     {
+     "id": "metalurgia",
+     "nombre": "Producción metalúrgica (ADIMRA)",
+     "grupo": "Industria",
+     "pronostico": 0.24,
+     "peso": 0.0,
+     "indicador": -1.94,
+     "error_tipico": 1.96
+    },
+    {
      "id": "acero",
      "nombre": "Producción de acero crudo",
      "grupo": "Industria",
@@ -134,12 +144,12 @@
    "mes": "2026-12",
    "preliminar": true,
    "estimacion": -2.1,
-   "inferior": -6.04,
-   "superior": 2.02,
-   "inferior68": -4.52,
-   "superior68": 0.38,
+   "inferior": -6.07,
+   "superior": 2.03,
+   "inferior68": -4.53,
+   "superior68": 0.39,
    "dias_habiles_vs_anio_anterior": -1,
-   "error_tipico": 2.5,
+   "error_tipico": 2.51,
    "error_ingenuo": null,
    "indicadores_disponibles": 2,
    "indicadores_totales": 2,
@@ -163,7 +173,7 @@
      "id": "prestamos_diario",
      "nombre": "Préstamos comerciales reales (mes hasta la fecha)",
      "grupo": "Mes en curso",
-     "pronostico": -1.94,
+     "pronostico": -1.95,
      "peso": 0.3265,
      "indicador": 6.86,
      "hasta_dia": 16,
@@ -174,7 +184,7 @@
      "id": "electricidad_industria_diaria",
      "nombre": "Electricidad de grandes usuarios industriales (mes hasta la fecha)",
      "grupo": "Mes en curso",
-     "pronostico": -2.27,
+     "pronostico": -2.28,
      "peso": 0.3092,
      "indicador": 0.9,
      "hasta_dia": 10,
@@ -958,15 +968,11 @@
    "grupo": "Industria",
    "fuente": "monitor-series",
    "serie": "adimra.indice",
-   "ultimo_mes": "2026-10",
-   "variacion_ultimo": -2.11,
+   "ultimo_mes": "2026-11",
+   "variacion_ultimo": -1.94,
    "unidad_variacion": "%",
    "correlacion": 0.45,
-   "error_tipico": 1.96,
-   "proxima_publicacion": {
-    "texto": "≈ del 15 al 25 de diciembre",
-    "metodo": "estimada"
-   }
+   "error_tipico": 1.96
   },
   {
    "id": "autos",
@@ -1312,7 +1318,7 @@
     "hasta": "2026-11",
     "valor": 0.67,
     "inferior": 0.43,
-    "superior": 0.91,
+    "superior": 0.92,
     "preliminar": false
    },
    {
@@ -1423,9 +1429,9 @@
    "estimados": 1,
    "preliminares": 1,
    "variacion": 0.91,
-   "error_tipico": 1.39,
-   "inferior": -1.38,
-   "superior": 3.2,
+   "error_tipico": 1.4,
+   "inferior": -1.39,
+   "superior": 3.21,
    "rem": 1.5,
    "rem_encuesta": "2026-11"
   }
