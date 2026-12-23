@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-22T08:03:02+00:00",
- "corrida_local": "22/12/2026 05:03",
+ "corrida": "2026-12-23T07:56:25+00:00",
+ "corrida_local": "23/12/2026 04:56",
  "ultimo_emae": "2026-10",
  "meses": [
   {
@@ -163,7 +163,7 @@
      "nombre": "Variación del mes anterior, corregida por días hábiles y cosecha",
      "grupo": "Mes en curso",
      "pronostico": -2.09,
-     "peso": 0.3644,
+     "peso": 0.3643,
      "indicador": null,
      "hasta_dia": null,
      "ultimo_dato": null,
@@ -174,10 +174,10 @@
      "nombre": "Préstamos comerciales reales (mes hasta la fecha)",
      "grupo": "Mes en curso",
      "pronostico": -1.95,
-     "peso": 0.3265,
-     "indicador": 6.86,
-     "hasta_dia": 16,
-     "ultimo_dato": "2026-12-16",
+     "peso": 0.3266,
+     "indicador": 6.82,
+     "hasta_dia": 17,
+     "ultimo_dato": "2026-12-17",
      "error_tipico": 2.05
     },
     {
@@ -185,7 +185,7 @@
      "nombre": "Electricidad de grandes usuarios industriales (mes hasta la fecha)",
      "grupo": "Mes en curso",
      "pronostico": -2.28,
-     "peso": 0.3092,
+     "peso": 0.3091,
      "indicador": 0.9,
      "hasta_dia": 10,
      "ultimo_dato": "2026-12-10",
