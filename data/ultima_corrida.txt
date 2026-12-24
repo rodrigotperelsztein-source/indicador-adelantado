@@ -1,5 +1,5 @@
-Trimestres (desest., var. %): 2026-T1 +0.66, 2026-T2 -0.95, 2026-T3 -1.56, 2026-T4 +0.91
-Acumulado 2026 hasta 2026-10: +0.72%; con 2026-11: +0.67%; con 2026-12: +0.44%
-2026-11: +0.1% i.a. (entre -2.7% y +2.9%), 11/25 indicadores, error típico 1.69 pp
-2026-12 (preliminar): -2.1% i.a. (entre -6.1% y +2.0%), 2/2 indicadores, error típico 2.51 pp
+Trimestres (desest., var. %): 2026-T1 +0.66, 2026-T2 -0.95, 2026-T3 -1.56, 2026-T4 +0.90
+Acumulado 2026 hasta 2026-10: +0.72%; con 2026-11: +0.67%; con 2026-12: +0.43%
+2026-11: +0.1% i.a. (entre -2.6% y +2.8%), 13/25 indicadores, error típico 1.66 pp
+2026-12 (preliminar): -2.1% i.a. (entre -6.0% y +2.0%), 2/2 indicadores, error típico 2.49 pp
 Evaluación 36 meses: combinada 1.54 pp, ingenuo 1.91 pp; el dato cayó dentro de la banda de 68% el 66.7% de las veces y de la de 90% el 91.7% (36 meses)

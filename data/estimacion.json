@@ -1,25 +1,27 @@
 {
- "corrida": "2026-12-23T07:56:25+00:00",
- "corrida_local": "23/12/2026 04:56",
+ "corrida": "2026-12-24T07:56:29+00:00",
+ "corrida_local": "24/12/2026 04:56",
  "ultimo_emae": "2026-10",
  "meses": [
   {
    "mes": "2026-11",
-   "estimacion": 0.09,
-   "inferior": -2.66,
-   "superior": 2.91,
-   "inferior68": -1.59,
-   "superior68": 1.79,
+   "estimacion": 0.07,
+   "inferior": -2.62,
+   "superior": 2.83,
+   "inferior68": -1.57,
+   "superior68": 1.74,
    "dias_habiles_vs_anio_anterior": 1,
-   "error_tipico": 1.69,
+   "error_tipico": 1.66,
    "error_ingenuo": 1.89,
-   "indicadores_disponibles": 11,
+   "indicadores_disponibles": 13,
    "indicadores_totales": 25,
    "disponibles": [
     "acero",
     "autos",
+    "cemento",
     "construya",
     "electricidad_industria",
+    "faena",
     "importaciones",
     "iva",
     "leche",
@@ -33,8 +35,8 @@
      "id": "factor",
      "nombre": "Factor común (promedio de todos los indicadores)",
      "grupo": "Todos",
-     "pronostico": 0.52,
-     "peso": 0.1695,
+     "pronostico": 0.44,
+     "peso": 0.1643,
      "indicador": null,
      "error_tipico": 1.49
     },
@@ -43,16 +45,25 @@
      "nombre": "Importaciones (INDEC)",
      "grupo": "Comercio exterior",
      "pronostico": 0.47,
-     "peso": 0.1417,
+     "peso": 0.1374,
      "indicador": 6.16,
      "error_tipico": 1.63
+    },
+    {
+     "id": "cemento",
+     "nombre": "Despacho de cemento (AFCP)",
+     "grupo": "Construcción",
+     "pronostico": 0.24,
+     "peso": 0.1294,
+     "indicador": 2.4,
+     "error_tipico": 1.67
     },
     {
      "id": "seguridad_social",
      "nombre": "Recaudación de seguridad social real (ARCA)",
      "grupo": "Empleo, crédito y expectativas",
      "pronostico": 0.25,
-     "peso": 0.1296,
+     "peso": 0.1257,
      "indicador": 0.0,
      "error_tipico": 1.7
     },
@@ -61,7 +72,7 @@
      "nombre": "Patentamientos de autos",
      "grupo": "Comercio y consumo",
      "pronostico": 0.12,
-     "peso": 0.1165,
+     "peso": 0.113,
      "indicador": 10.76,
      "error_tipico": 1.79
     },
@@ -70,36 +81,27 @@
      "nombre": "Producción automotriz (ADEFA)",
      "grupo": "Industria",
      "pronostico": -0.76,
-     "peso": 0.1159,
+     "peso": 0.1124,
      "indicador": -17.78,
      "error_tipico": 1.8
+    },
+    {
+     "id": "faena",
+     "nombre": "Faena vacuna",
+     "grupo": "Agro",
+     "pronostico": -0.66,
+     "peso": 0.1098,
+     "indicador": -1.58,
+     "error_tipico": 1.82
     },
     {
      "id": "prestamos",
      "nombre": "Préstamos comerciales reales (BCRA)",
      "grupo": "Empleo, crédito y expectativas",
      "pronostico": 0.14,
-     "peso": 0.1114,
+     "peso": 0.108,
      "indicador": 5.02,
      "error_tipico": 1.83
-    },
-    {
-     "id": "leche",
-     "nombre": "Producción de leche",
-     "grupo": "Agro",
-     "pronostico": 0.01,
-     "peso": 0.1083,
-     "indicador": 0.67,
-     "error_tipico": 1.86
-    },
-    {
-     "id": "iva",
-     "nombre": "Recaudación de IVA DGI real (ARCA)",
-     "grupo": "Comercio y consumo",
-     "pronostico": -0.38,
-     "peso": 0.107,
-     "indicador": -0.99,
-     "error_tipico": 1.87
     },
     {
      "id": "metalurgia",
@@ -136,6 +138,24 @@
      "peso": 0.0,
      "indicador": 16.0,
      "error_tipico": 1.91
+    },
+    {
+     "id": "iva",
+     "nombre": "Recaudación de IVA DGI real (ARCA)",
+     "grupo": "Comercio y consumo",
+     "pronostico": -0.38,
+     "peso": 0.0,
+     "indicador": -0.99,
+     "error_tipico": 1.87
+    },
+    {
+     "id": "leche",
+     "nombre": "Producción de leche",
+     "grupo": "Agro",
+     "pronostico": 0.01,
+     "peso": 0.0,
+     "indicador": 0.67,
+     "error_tipico": 1.86
     }
    ],
    "preliminar": false
@@ -143,13 +163,13 @@
   {
    "mes": "2026-12",
    "preliminar": true,
-   "estimacion": -2.1,
-   "inferior": -6.07,
-   "superior": 2.03,
+   "estimacion": -2.12,
+   "inferior": -6.05,
+   "superior": 1.98,
    "inferior68": -4.53,
-   "superior68": 0.39,
+   "superior68": 0.35,
    "dias_habiles_vs_anio_anterior": -1,
-   "error_tipico": 2.51,
+   "error_tipico": 2.49,
    "error_ingenuo": null,
    "indicadores_disponibles": 2,
    "indicadores_totales": 2,
@@ -162,8 +182,8 @@
      "id": "ingenuo",
      "nombre": "Variación del mes anterior, corregida por días hábiles y cosecha",
      "grupo": "Mes en curso",
-     "pronostico": -2.09,
-     "peso": 0.3643,
+     "pronostico": -2.11,
+     "peso": 0.3642,
      "indicador": null,
      "hasta_dia": null,
      "ultimo_dato": null,
@@ -173,19 +193,19 @@
      "id": "prestamos_diario",
      "nombre": "Préstamos comerciales reales (mes hasta la fecha)",
      "grupo": "Mes en curso",
-     "pronostico": -1.95,
-     "peso": 0.3266,
-     "indicador": 6.82,
-     "hasta_dia": 17,
-     "ultimo_dato": "2026-12-17",
+     "pronostico": -1.96,
+     "peso": 0.3267,
+     "indicador": 6.8,
+     "hasta_dia": 18,
+     "ultimo_dato": "2026-12-18",
      "error_tipico": 2.05
     },
     {
      "id": "electricidad_industria_diaria",
      "nombre": "Electricidad de grandes usuarios industriales (mes hasta la fecha)",
      "grupo": "Mes en curso",
-     "pronostico": -2.28,
-     "peso": 0.3091,
+     "pronostico": -2.3,
+     "peso": 0.309,
      "indicador": 0.9,
      "hasta_dia": 10,
      "ultimo_dato": "2026-12-10",
@@ -1065,16 +1085,11 @@
    "grupo": "Construcción",
    "fuente": "monitor-series",
    "serie": "cemento.despacho",
-   "ultimo_mes": "2026-10",
-   "variacion_ultimo": -9.34,
+   "ultimo_mes": "2026-11",
+   "variacion_ultimo": 2.4,
    "unidad_variacion": "%",
    "correlacion": 0.64,
-   "error_tipico": 1.67,
-   "proxima_publicacion": {
-    "texto": "≈ principios de diciembre",
-    "metodo": "estimada",
-    "demorado": true
-   }
+   "error_tipico": 1.67
   },
   {
    "id": "construya",
@@ -1295,15 +1310,11 @@
    "grupo": "Agro",
    "fuente": "monitor-series",
    "serie": "faena.vacunos",
-   "ultimo_mes": "2026-10",
-   "variacion_ultimo": -11.57,
+   "ultimo_mes": "2026-11",
+   "variacion_ultimo": -1.58,
    "unidad_variacion": "%",
    "correlacion": 0.16,
-   "error_tipico": 1.82,
-   "proxima_publicacion": {
-    "texto": "≈ mediados de diciembre",
-    "metodo": "estimada"
-   }
+   "error_tipico": 1.82
   }
  ],
  "avisos": [],
@@ -1318,14 +1329,14 @@
     "hasta": "2026-11",
     "valor": 0.67,
     "inferior": 0.43,
-    "superior": 0.92,
+    "superior": 0.91,
     "preliminar": false
    },
    {
     "hasta": "2026-12",
-    "valor": 0.44,
+    "valor": 0.43,
     "inferior": -0.12,
-    "superior": 1.01,
+    "superior": 1.0,
     "preliminar": true
    }
   ]
@@ -1423,15 +1434,15 @@
   },
   {
    "trimestre": "2026-T4",
-   "nivel": 152.56,
+   "nivel": 152.53,
    "meses": 3,
    "oficiales": 1,
    "estimados": 1,
    "preliminares": 1,
-   "variacion": 0.91,
-   "error_tipico": 1.4,
-   "inferior": -1.39,
-   "superior": 3.21,
+   "variacion": 0.9,
+   "error_tipico": 1.38,
+   "inferior": -1.38,
+   "superior": 3.18,
    "rem": 1.5,
    "rem_encuesta": "2026-11"
   }
