@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-27T07:51:38+00:00",
- "corrida_local": "27/12/2026 04:51",
+ "corrida": "2026-12-27T11:26:10+00:00",
+ "corrida_local": "27/12/2026 08:26",
  "ultimo_emae": "2026-10",
  "meses": [
   {
@@ -1317,11 +1317,7 @@
    "error_tipico": 1.82
   }
  ],
- "avisos": [
-  "isac: se usa la copia anterior (No pude bajar https://raw.githubusercontent.com/rodrigotperelsztein-source/monitor-series/main/data/series/isac.original.csv: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/rodrigotperelsztein-source/monitor-series/main/data/series/isac.original.csv)",
-  "gasoil_g3: se usa la copia anterior (No pude bajar https://raw.githubusercontent.com/rodrigotperelsztein-source/monitor-series/main/data/series/ventas_combustibles.gasoil_g3_total.csv: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/rodrigotperelsztein-source/monitor-series/main/data/series/ventas_combustibles.gasoil_g3_total.csv)",
-  "faena: se usa la copia anterior (No pude bajar https://raw.githubusercontent.com/rodrigotperelsztein-source/monitor-series/main/data/series/faena.vacunos.csv: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/rodrigotperelsztein-source/monitor-series/main/data/series/faena.vacunos.csv)"
- ],
+ "avisos": [],
  "acumulado": {
   "anio": 2026,
   "real": {
