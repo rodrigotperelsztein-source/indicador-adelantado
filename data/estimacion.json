@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-27T11:26:10+00:00",
- "corrida_local": "27/12/2026 08:26",
+ "corrida": "2026-12-28T13:40:41+00:00",
+ "corrida_local": "28/12/2026 10:40",
  "ultimo_emae": "2026-10",
  "meses": [
   {
@@ -163,13 +163,13 @@
   {
    "mes": "2026-12",
    "preliminar": true,
-   "estimacion": -2.12,
-   "inferior": -6.05,
-   "superior": 1.98,
+   "estimacion": -2.11,
+   "inferior": -6.06,
+   "superior": 2.01,
    "inferior68": -4.53,
-   "superior68": 0.35,
+   "superior68": 0.38,
    "dias_habiles_vs_anio_anterior": -1,
-   "error_tipico": 2.49,
+   "error_tipico": 2.51,
    "error_ingenuo": null,
    "indicadores_disponibles": 2,
    "indicadores_totales": 2,
@@ -183,7 +183,7 @@
      "nombre": "Variación del mes anterior, corregida por días hábiles y cosecha",
      "grupo": "Mes en curso",
      "pronostico": -2.11,
-     "peso": 0.3642,
+     "peso": 0.3726,
      "indicador": null,
      "hasta_dia": null,
      "ultimo_dato": null,
@@ -194,7 +194,7 @@
      "nombre": "Préstamos comerciales reales (mes hasta la fecha)",
      "grupo": "Mes en curso",
      "pronostico": -1.96,
-     "peso": 0.3268,
+     "peso": 0.3343,
      "indicador": 6.74,
      "hasta_dia": 21,
      "ultimo_dato": "2026-12-21",
@@ -204,12 +204,12 @@
      "id": "electricidad_industria_diaria",
      "nombre": "Electricidad de grandes usuarios industriales (mes hasta la fecha)",
      "grupo": "Mes en curso",
-     "pronostico": -2.3,
-     "peso": 0.309,
-     "indicador": 0.9,
-     "hasta_dia": 10,
-     "ultimo_dato": "2026-12-10",
-     "error_tipico": 2.11
+     "pronostico": -2.28,
+     "peso": 0.2932,
+     "indicador": 5.24,
+     "hasta_dia": 22,
+     "ultimo_dato": "2026-12-22",
+     "error_tipico": 2.19
     }
    ]
   }
@@ -1434,15 +1434,15 @@
   },
   {
    "trimestre": "2026-T4",
-   "nivel": 152.53,
+   "nivel": 152.54,
    "meses": 3,
    "oficiales": 1,
    "estimados": 1,
    "preliminares": 1,
    "variacion": 0.9,
-   "error_tipico": 1.38,
-   "inferior": -1.38,
-   "superior": 3.18,
+   "error_tipico": 1.39,
+   "inferior": -1.39,
+   "superior": 3.19,
    "rem": 1.5,
    "rem_encuesta": "2026-11"
   }
