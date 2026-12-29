@@ -53,3 +53,5 @@ corrida,mes,estimacion,inferior,superior,inferior68,superior68,indicadores_dispo
 2026-12-24T07:56:29+00:00,2026-11,0.07,-2.62,2.83,-1.57,1.74,13,2026-10,acero|autos|cemento|construya|electricidad_industria|faena|importaciones|iva|leche|metalurgia|patentamientos|prestamos|seguridad_social,cemento|faena
 2026-12-24T07:56:29+00:00,2026-12,-2.12,-6.05,1.98,-4.53,0.35,2,2026-10,prestamos_diario|electricidad_industria_diaria,
 2026-12-28T13:40:41+00:00,2026-12,-2.11,-6.06,2.01,-4.53,0.38,2,2026-10,prestamos_diario|electricidad_industria_diaria,
+2026-12-29T18:52:37+00:00,2026-11,0.05,-2.72,2.9,-1.64,1.78,17,2026-10,acero|autos|cemento|construya|electricidad_industria|faena|gasoil|gasoil_carga|gasoil_g3|importaciones|iva|leche|metalurgia|naftas|patentamientos|prestamos|seguridad_social,gasoil|gasoil_carga|gasoil_g3|naftas
+2026-12-29T18:52:37+00:00,2026-12,-2.12,-6.12,2.04,-4.57,0.39,2,2026-10,prestamos_diario|electricidad_industria_diaria,
